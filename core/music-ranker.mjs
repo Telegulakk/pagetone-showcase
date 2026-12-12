@@ -1,6 +1,6 @@
 import {resolveRules, ruleVersion} from "./interaction-rules.mjs";
 
-// spotiDF pilot v1. Distances use all seven axes on the 0–5 model scale.
+// PageTone pilot v1. Distances use all seven axes on the 0–5 model scale.
 export const axes = Object.freeze(["sakin", "huzun", "gerilim", "aksiyon", "gorkemli", "gizem", "yolculuk"]);
 
 function checkScores(scores) {

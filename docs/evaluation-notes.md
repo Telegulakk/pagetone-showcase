@@ -1,4 +1,4 @@
-# PageTone (spotiDF) — Deney ve Değerlendirme Notları
+# PageTone — Deney ve Değerlendirme Notları
 
 Bu notlar, 537 sayfalık epik fantastik bir roman (302 tekil sahne) ve 114 parçalık yerel enstrümantal arşiv üzerinde toplanan 110+ dinleme kaydından elde edilen ölçümleri özetler.
 

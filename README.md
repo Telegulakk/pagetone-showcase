@@ -1,6 +1,6 @@
-# PageTone (spotiDF) — Mimari ve Çekirdek Sıralama Motoru
+# PageTone — Mimari ve Çekirdek Sıralama Motoru
 
-> **Durum Notu:** Bitirme projesi (**PageTone / spotiDF**) aktif geliştirme aşamasındadır. Bu vitrin deposu proje mimarisini, deney bulgularını ve bağımsız çalışan çekirdek sıralama motorunu (`core/`) paylaşır. Telifli kitap/ses dosyaları ve tam masaüstü istemci ayrı geliştirme deposunda tutulur.
+> **Durum Notu:** Bitirme projesi (**PageTone**) aktif geliştirme aşamasındadır. Bu vitrin deposu proje mimarisini, deney bulgularını ve bağımsız çalışan çekirdek sıralama motorunu (`core/`) paylaşır. Telifli kitap/ses dosyaları ve tam masaüstü istemci ayrı geliştirme deposunda tutulur.
 
 ## Problem ve Amaç
 
