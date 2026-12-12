@@ -1,0 +1,22 @@
+{
+  "format": "pagetone-directional-v1",
+  "training": "v0.5, B22-B24, 59 listening decisions (22 November snapshot)",
+  "above": {
+    "sakin": 0.9676369763279492,
+    "huzun": 0.6213389125088804,
+    "gerilim": 1.019178071106901,
+    "aksiyon": 1.2275604003318221,
+    "gorkemli": 0.9299304544149775,
+    "gizem": 0.8095228457462821,
+    "yolculuk": 1.0225170550854825
+  },
+  "below": {
+    "sakin": 1.1220686634147936,
+    "huzun": 0.978704238897752,
+    "gerilim": 1.1232717155771992,
+    "aksiyon": 0.8263964693218475,
+    "gorkemli": 0.9663056521125274,
+    "gizem": 0.9942604958584275,
+    "yolculuk": 0.9211246713345512
+  }
+}
